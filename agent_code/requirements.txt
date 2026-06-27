@@ -1,0 +1,26 @@
+# requirements.txt
+# Install everything with: pip install -r requirements.txt
+# Then set your API key in .env (see .env.example)
+
+# ── Core LangChain stack ──
+langchain==0.2.16
+langchain-groq==0.1.9
+langchain-community==0.2.16
+langchain-core==0.2.38
+
+# ── Vector databases (use whichever you prefer) ──
+chromadb==0.5.3
+faiss-cpu==1.8.0
+
+# ── Embeddings model (HuggingFace) ──
+sentence-transformers==3.0.1
+
+# ── Web search tool ──
+duckduckgo-search==6.2.13
+
+# ── LangSmith tracing (optional but recommended) ──
+langsmith==0.1.98
+
+# ── Utilities ──
+python-dotenv==1.0.1
+requests==2.32.3
